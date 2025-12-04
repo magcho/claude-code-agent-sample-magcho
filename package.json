@@ -1,16 +1,26 @@
 {
   "name": "claude-code-agent-sample-magcho",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "リバーシゲーム（オセロ）- React実装",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^5.0.0"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/magcho/claude-code-agent-sample-magcho.git"
   },
-  "keywords": [],
+  "keywords": ["reversi", "othello", "game", "react"],
   "author": "",
   "license": "ISC",
   "bugs": {
